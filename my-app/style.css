@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0d1b2a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background: #1b2a3b;
+  padding: 50px 60px;
+  border-radius: 12px;
+  border: 1px solid #0af;
+  box-shadow: 0 0 30px rgba(0, 170, 255, 0.25);
+}
+
+h1 { color: #ffffff; font-size: 2.5rem; margin-bottom: 16px; }
+p  { color: #a0b8c8; font-size: 1.05rem; margin: 8px 0; }
+
+.badge {
+  display: inline-block;
+  background: #0af;
+  color: #0d1b2a;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-top: 20px;
+}
